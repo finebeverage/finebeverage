@@ -1,0 +1,16 @@
+# Site-wide settings. Store details (phone, hours, address) live in _data/store.yml
+title: Fine Beverage Philadelphia
+description: Fine Beverage Philadelphia is your trusted beer distributor in Philadelphia, located at 7159 Ogontz Ave. Visit us today!
+lang: en
+timezone: America/New_York
+permalink: /post/:title/
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { image: /assets/images/store/store-01.jpg }
+exclude: [README.md, Gemfile, Gemfile.lock]

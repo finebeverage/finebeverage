@@ -1,0 +1,72 @@
+- name: "Four Loko"
+  image: /assets/images/beers/single-cans-malts-four-loko.jpg
+  description: "Four Loko Single Can is available at Fine Beverage on Ogontz Ave. Known for its bold flavor options and strong malt beverage style, Four Loko is a popular ready-to-drink choice for customers looking for a flavorful single can option."
+
+- name: "Great America Blueberry"
+  image: /assets/images/beers/single-cans-malts-great-america-blueberry.jpg
+  description: "Great America Blueberry Single Can is available at Fine Beverage on Ogontz Ave. Great America Blueberry offers a sweet berry flavor with a smooth, refreshing ready-to-drink taste."
+
+- name: "Great America Peach"
+  image: /assets/images/beers/single-cans-malts-great-america-peach.jpg
+  description: "Great America Peach Single Can is available at Fine Beverage on Ogontz Ave. Great America Peach offers a smooth, sweet peach flavor with a refreshing ready-to-drink finish."
+
+- name: "Great America Watermelon"
+  image: /assets/images/beers/single-cans-malts-great-america-watermelon.jpg
+  description: "Great America Watermelon Single Can is available at Fine Beverage on Ogontz Ave. Great America Watermelon features a juicy, fruit-forward watermelon flavor in a convenient ready-to-drink can."
+
+- name: "Great America Apple Pie"
+  image: /assets/images/beers/single-cans-malts-great-america-apple-pie.jpg
+  description: "Great America Apple Pie Single Can is available at Fine Beverage on Ogontz Ave. Great America Apple Pie offers a sweet, dessert-inspired flavor with a smooth, ready-to-drink finish."
+
+- name: "Great America Lemonade"
+  image: /assets/images/beers/single-cans-malts-great-america-lemonade.jpg
+  description: "Great America Lemonade Single Can is available at Fine Beverage on Ogontz Ave. Great America Lemonade offers a bright, citrus-style flavor with a refreshing ready-to-drink taste."
+
+- name: "Great America Strawberry"
+  image: /assets/images/beers/single-cans-malts-great-america-strawberry.jpg
+  description: "Great America Strawberry Single Can is available at Fine Beverage on Ogontz Ave. Great America Strawberry delivers a sweet, fruity strawberry flavor in a convenient single-serve can."
+
+- name: "Jack Daniels Cola"
+  image: /assets/images/beers/single-cans-malts-jack-daniels-cola.jpg
+  description: "Jack Daniel’s Single Can is available at Fine Beverage on Ogontz Ave. Jack Daniel’s ready-to-drink options offer classic cocktail-inspired flavor in a convenient single-serve can."
+
+- name: "ClubTails Long Island Iced Tea"
+  image: /assets/images/beers/single-cans-malts-clubtails-long-island-iced-tea.jpg
+  description: "Clubtails Single Can is available at Fine Beverage on Ogontz Ave. Clubtails offers cocktail-inspired flavors in a convenient ready-to-drink can, perfect for customers looking for a sweet and flavorful single-serve option."
+
+- name: "MXD Black Cherry Lemonade"
+  image: /assets/images/beers/single-cans-malts-mxd-black-cherry-lemonade.jpg
+  description: "MXD Single Can is available at Fine Beverage on Ogontz Ave. MXD offers bold, cocktail-inspired flavors in a ready-to-drink malt beverage, making it a popular single-can option for flavored beverage fans."
+
+- name: "Rita's Lemon Limeade"
+  image: /assets/images/beers/single-cans-malts-ritas-lemon-limeade.jpg
+  description: "Rita’s Single Can is available at Fine Beverage on Ogontz Ave. Rita’s offers margarita-inspired flavored malt beverages with bold, fruity taste in a ready-to-drink can."
+
+- name: "Seagram's Ginger Ale"
+  image: /assets/images/beers/single-cans-malts-seagrams-ginger-ale.jpg
+  description: "Seagram’s Single Can is available at Fine Beverage on Ogontz Ave. Seagram’s is known for its fruity, refreshing flavored malt beverages with smooth, easy-drinking taste in convenient single-serve options."
+
+- name: "Smirnoff Ice Green Apple"
+  image: /assets/images/beers/single-cans-malts-smirnoff-ice-green-apple.jpg
+  description: "Smirnoff Ice Green Apple Single Can is available at Fine Beverage on Ogontz Ave. Smirnoff Ice Green Apple delivers a crisp, sweet apple flavor with a refreshing ready-to-drink taste."
+
+- name: "Smirnoff Ice Mango"
+  image: /assets/images/beers/single-cans-malts-smirnoff-ice-mango.jpg
+  description: "Smirnoff Ice Mango Single Can is available at Fine Beverage on Ogontz Ave. Smirnoff Ice Mango offers a sweet, tropical mango flavor with a smooth and refreshing malt beverage finish."
+
+- name: "Smirnoff Ice Original"
+  image: /assets/images/beers/single-cans-malts-smirnoff-ice-original.jpg
+  description: "Smirnoff Ice Original Single Can is available at Fine Beverage on Ogontz Ave. Smirnoff Ice Original is known for its crisp, citrus-style flavor and refreshing ready-to-drink malt beverage taste."
+
+- name: "Steel Reserve 211"
+  image: /assets/images/beers/single-cans-malts-steel-reserve-211.jpg
+  description: "Steel Reserve Single Can is available at Fine Beverage on Ogontz Ave. Steel Reserve is known for its bold, full-flavored malt beverage taste and is a popular choice for customers looking for a stronger beer-style option."
+
+- name: "Smirnoff Ice Smash"
+  image: /assets/images/beers/single-cans-malts-smirnoff-ice-smash.jpg
+  description: "Smirnoff Ice Smash Single Can is available at Fine Beverage on Ogontz Ave. Smirnoff Ice Smash offers bold fruit flavors in a convenient ready-to-drink malt beverage, making it a popular flavored beverage option."
+
+- name: "Simply Lemonade"
+  image: /assets/images/beers/single-cans-malts-simply-lemonade.jpg
+  description: "Simply Spiked Single Can is available at Fine Beverage on Ogontz Ave. Simply Spiked offers bright, fruit-forward flavors in a refreshing ready-to-drink can, inspired by the familiar Simply beverage taste."
+

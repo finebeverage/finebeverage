@@ -1,0 +1,10 @@
+<div class="slideshow" role="region" aria-roledescription="carousel" aria-label="{{ include.label }}">
+  <div class="slides" tabindex="0">
+    {% for i in include.images %}<img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}"{% if include.eager and forloop.first %}{% else %} loading="lazy"{% endif %}>
+    {% endfor %}
+  </div>
+  <div class="slide-buttons">
+    <button class="prev" aria-label="Previous picture">←</button>
+    <button class="next" aria-label="Next picture">→</button>
+  </div>
+</div>

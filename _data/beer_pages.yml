@@ -1,0 +1,5 @@
+# The pages in the "Beers" menu, in order.
+- { name: Single Bottles, url: /single-bottles/ }
+- { name: Single Cans, url: /single-cans/ }
+- { name: Single Cans Malts, url: /single-cans-malts/ }
+- { name: Single Cans Seltzers, url: /single-cans-seltzers/ }

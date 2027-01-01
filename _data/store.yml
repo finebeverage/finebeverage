@@ -1,0 +1,24 @@
+# Change something here and it updates on every page.
+name: Fine Beverage
+phone: "(267) 903-7334"
+phone_link: "+12679037334"
+email: finebeverage19138@gmail.com
+street: 7159 Ogontz Ave
+city: Philadelphia
+state: PA
+zip: "19138"
+directions: https://www.google.com/maps/dir/?api=1&destination=Fine+Beverage+7159+Ogontz+Ave+Philadelphia+PA+19138
+map: https://www.google.com/maps?q=7159+Ogontz+Ave,+Philadelphia,+PA+19138&z=15&output=embed
+
+hours:
+  - days: Monday – Saturday
+    open: "10:00 AM"
+    close: "8:00 PM"
+  - days: Sunday
+    open: "11:00 AM"
+    close: "5:00 PM"
+
+# Leave a link empty to hide its icon.
+facebook: ""
+instagram: https://www.instagram.com/finebeverage19138/
+tiktok: ""

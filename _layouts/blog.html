@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="wrap blog">
+  <h1>{{ page.title }}</h1>
+  <nav class="blog-cats" aria-label="Blog categories">
+    <a href="{{ '/blog/' | relative_url }}"{% unless page.category_slug %} aria-current="page"{% endunless %}>All Posts</a>
+    {% for c in site.data.blog_categories %}{% capture u %}/blog/categories/{{ c.slug }}/{% endcapture %}<a href="{{ u | relative_url }}"{% if page.category_slug == c.slug %} aria-current="page"{% endif %}>{{ c.name }}</a>
+    {% endfor %}
+  </nav>
+  {% if page.category_slug %}{% assign posts = site.categories[page.category_slug] %}{% else %}{% assign posts = site.posts %}{% endif %}
+  <div class="post-list">
+    {% for p in posts %}
+    <a class="post-card" href="{{ p.url | relative_url }}">
+      <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+      <h2>{{ p.title }}</h2>
+      <p>{{ p.date | date: "%B %-d, %Y" }}</p>
+    </a>
+    {% else %}<p>No posts here yet.</p>
+    {% endfor %}
+  </div>
+</div>

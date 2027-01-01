@@ -1,0 +1,37 @@
+---
+layout: default
+title: Beer Distributor Philadelphia
+full_title: Beer Distributor Philadelphia | Fine Beverage Philadelphia – Ogontz Ave
+---
+{% assign s = site.data.store %}
+{% assign g = site.data.gallery %}
+<section class="wrap intro">
+  <div>
+    <h1>Your Neighborhood Spot</h1>
+    <p>Fine Beverage is your friendly neighborhood beer store on Ogontz Ave in Philadelphia, located next to the Pennsylvania Liquor Store. We offer cold beer, RTDs, seltzers, slushies, lottery, and ice for quick and convenient shopping. Must be 21+ to purchase alcohol.</p>
+  </div>
+  {% include slideshow.html images=g.store label="Photos of the store" eager=true %}
+</section>
+
+<section class="wrap selection">
+  <p class="eyebrow">Our Selection</p>
+  <h2>Cold Beer Variety</h2>
+  <div class="three">
+    <div><h3>Singles</h3>{% include slideshow.html images=g.singles label="Singles" %}</div>
+    <div><h3>6 Packs</h3>{% include slideshow.html images=g.six_packs label="6 packs" %}</div>
+    <div><h3>24 Packs</h3>{% include slideshow.html images=g.twenty_four_packs label="24 packs" %}</div>
+  </div>
+</section>
+
+<section class="wrap visit">
+  <iframe class="map" src="{{ s.map }}" title="Map to Fine Beverage" loading="lazy"></iframe>
+  <div class="contact-card">
+    <h2>Contact</h2>
+    <p>Call: <a href="tel:{{ s.phone_link }}">{{ s.phone }}</a></p>
+    <p>Email: <a href="mailto:{{ s.email }}">{{ s.email }}</a></p>
+    <p>{{ s.street }}, {{ s.city }}, {{ s.state }} {{ s.zip }}<br>Next to the PA Liquor Store. <a href="{{ s.directions }}">Directions</a></p>
+    <h2>Hours</h2>
+    {% for h in s.hours %}<p>{{ h.days }}<br>{{ h.open }} – {{ h.close }}</p>
+    {% endfor %}
+  </div>
+</section>

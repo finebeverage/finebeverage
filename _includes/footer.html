@@ -1,0 +1,12 @@
+{% assign s = site.data.store %}
+<footer class="site-footer">
+  <img src="{{ '/assets/images/logo-footer.png' | relative_url }}" alt="Fine Beverage, Shop Here and Save" width="106" loading="lazy">
+  <p>{{ s.street }}, {{ s.city }}, {{ s.state }} {{ s.zip }}</p>
+  <p><a href="tel:{{ s.phone_link }}">{{ s.phone }}</a> | <a href="mailto:{{ s.email }}">{{ s.email }}</a></p>
+  <p class="social">
+    {% if s.facebook != "" %}<a href="{{ s.facebook }}">Facebook</a>{% endif %}
+    {% if s.instagram != "" %}<a href="{{ s.instagram }}">Instagram</a>{% endif %}
+    {% if s.tiktok != "" %}<a href="{{ s.tiktok }}">TikTok</a>{% endif %}
+  </p>
+  <p class="small">© {{ site.time | date: "%Y" }} Fine Beverage. Your Local Friendly Liquor Store. All rights reserved.</p>
+</footer>

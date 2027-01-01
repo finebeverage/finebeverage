@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign s = site.data.store %}
+<div class="wrap collection">
+  <h1>{{ page.heading }}</h1>
+  <p class="lead">{{ page.intro }}</p>
+  <div class="beer-grid">
+    {% for b in site.data[page.list] %}
+    <article class="beer">
+      <img src="{{ b.image | relative_url }}" alt="{{ b.name | escape }}" loading="lazy">
+      <h2>{{ b.name }}</h2>
+      <p>{{ b.description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="notice">Stop by {{ s.name }} on Ogontz Ave or call us at <a href="tel:{{ s.phone_link }}">{{ s.phone }}</a> to check availability.<br>21+ only. Valid ID required. Please drink responsibly.</p>
+</div>

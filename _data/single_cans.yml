@@ -1,0 +1,60 @@
+- name: "Bud Ice"
+  image: /assets/images/beers/single-cans-bud-ice.jpg
+  description: "Bud Ice Single Can is available at Fine Beverage on Ogontz Ave. Known for its smooth, crisp, and bold lager taste, Bud Ice is a popular choice for customers looking for a cold, classic beer option."
+
+- name: "Bud Light"
+  image: /assets/images/beers/single-cans-bud-light.jpg
+  description: "Bud Light Single Can is available at Fine Beverage on Ogontz Ave. This light American lager is known for its clean, crisp, and refreshing taste, making it a popular everyday beer choice."
+
+- name: "Bud Light Lime"
+  image: /assets/images/beers/single-cans-bud-light-lime.jpg
+  description: "Bud Light Lime Single Can is available at Fine Beverage on Ogontz Ave. Bud Light Lime offers a light, crisp beer taste with a refreshing lime flavor, perfect for customers who enjoy citrus-style beer options."
+
+- name: "Bud Light Platinum"
+  image: /assets/images/beers/single-cans-bud-light-platinum.jpg
+  description: "Bud Light Platinum Single Can is available at Fine Beverage on Ogontz Ave. Known for its smooth, slightly sweeter taste and bold finish, Bud Light Platinum is a popular choice for customers looking for a premium light beer option."
+
+- name: "Corona"
+  image: /assets/images/beers/single-cans-corona.jpg
+  description: "Corona Single Can is available at Fine Beverage on Ogontz Ave. This popular Mexican lager is known for its crisp, smooth, and refreshing taste with a clean finish."
+
+- name: "Heineken"
+  image: /assets/images/beers/single-cans-heineken.jpg
+  description: "Heineken Single Can is available at Fine Beverage on Ogontz Ave. Known for its smooth, crisp, and refreshing premium lager taste, Heineken offers a balanced flavor with a clean finish."
+
+- name: "Michelob Ultra"
+  image: /assets/images/beers/single-cans-michelob-ultra.jpg
+  description: "Michelob Ultra Single Can is available at Fine Beverage on Ogontz Ave. Known for its light, crisp, and refreshing taste, Michelob Ultra is a popular choice for customers looking for a smooth, easy-drinking beer option."
+
+- name: "Miller High Life"
+  image: /assets/images/beers/single-cans-miller-high-life.jpg
+  description: "Miller High Life Single Can is available at Fine Beverage on Ogontz Ave. Known as a classic American lager, Miller High Life offers a smooth, crisp, and refreshing taste with a clean finish."
+
+- name: "Miller Lite"
+  image: /assets/images/beers/single-cans-miller-lite.jpg
+  description: "Miller Lite Single Can is available at Fine Beverage on Ogontz Ave. Known for its smooth, crisp, and refreshing light beer taste, Miller Lite is a classic choice for casual occasions and everyday enjoyment."
+
+- name: "Modelo"
+  image: /assets/images/beers/single-cans-modelo.jpg
+  description: "Modelo Single Can is available at Fine Beverage on Ogontz Ave. Modelo is known for its rich, smooth, and refreshing Mexican lager taste, making it a popular choice for customers who enjoy full-flavored beer."
+
+- name: "Modelo Chelada"
+  image: /assets/images/beers/single-cans-modelo-chelada.jpg
+  description: "Modelo Chelada Single Can is available at Fine Beverage on Ogontz Ave. Modelo Chelada offers a bold, refreshing beer blend with savory and citrus-inspired flavor, making it a popular flavored beer option."
+
+- name: "Natty Daddy"
+  image: /assets/images/beers/single-cans-natty-daddy.jpg
+  description: "Natty Daddy Single Can is available at Fine Beverage on Ogontz Ave. Known for its bold, full-flavored lager taste, Natty Daddy is a popular choice for customers looking for a stronger beer option."
+
+- name: "Natural Ice"
+  image: /assets/images/beers/single-cans-natural-ice.jpg
+  description: "Natural Ice Single Can is available at Fine Beverage on Ogontz Ave. Natural Ice is known for its crisp, bold, and refreshing taste, offering a classic beer option with a smooth finish."
+
+- name: "Stella Artois"
+  image: /assets/images/beers/single-cans-stella-artois.jpg
+  description: "Stella Artois Single Can is available at Fine Beverage on Ogontz Ave. Known for its smooth, crisp, and refreshing premium lager taste, Stella Artois offers a balanced flavor with a clean finish."
+
+- name: "Yuengling Lager"
+  image: /assets/images/beers/single-cans-yuengling-lager.jpg
+  description: "Yuengling Lager Single Can is available at Fine Beverage on Ogontz Ave. This classic lager is known for its smooth, rich, and balanced taste with a crisp finish, making it a local favorite."
+

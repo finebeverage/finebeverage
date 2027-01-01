@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="kbTOg8BpeK48Thcf4EaMTX-KrtE7YYRC9uJwFmgXLNw">
+<title>{{ page.full_title | default: nil }}{% unless page.full_title %}{{ page.title }} | {{ site.title }}{% endunless %}</title>
+{% seo title=false %}
+<link rel="icon" href="{{ '/assets/images/logo.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{% if page.url == '/' %}{% include store-schema.html %}{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+{% include header.html %}
+<main id="main">
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
+</html>

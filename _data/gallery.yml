@@ -1,0 +1,83 @@
+# Pictures in the home page slideshows.
+singles:
+  - image: /assets/images/home/singles-01.jpg
+    alt: Budweiser bottle
+  - image: /assets/images/home/singles-02.jpg
+    alt: Bud Light bottle
+  - image: /assets/images/home/singles-03.jpg
+    alt: Corona Extra bottle
+  - image: /assets/images/home/singles-04.jpg
+    alt: Coors Light bottle
+  - image: /assets/images/home/singles-05.jpg
+    alt: Dos Equis bottle
+  - image: /assets/images/home/singles-06.jpg
+    alt: Guinness bottle
+  - image: /assets/images/home/singles-07.jpg
+    alt: Heineken bottle
+  - image: /assets/images/home/singles-08.jpg
+    alt: Landshark bottle
+  - image: /assets/images/home/singles-09.jpg
+    alt: Medalla bottle
+  - image: /assets/images/home/singles-10.jpg
+    alt: Modelo Especial bottle
+  - image: /assets/images/home/singles-11.jpg
+    alt: Modelo Chelada bottle
+  - image: /assets/images/home/singles-12.jpg
+    alt: Miller Lite bottle
+  - image: /assets/images/home/singles-13.jpg
+    alt: Michelob Ultra bottle
+  - image: /assets/images/home/singles-14.jpg
+    alt: Presidente bottle
+  - image: /assets/images/home/singles-15.jpg
+    alt: Pacifico bottle
+  - image: /assets/images/home/singles-16.jpg
+    alt: Stella Artois bottle
+six_packs:
+  - image: /assets/images/home/six-packs-01.jpg
+    alt: Bud Light 6 pack
+  - image: /assets/images/home/six-packs-02.jpg
+    alt: Corona Extra 6 pack
+  - image: /assets/images/home/six-packs-03.jpg
+    alt: Modelo Especial 6 pack
+  - image: /assets/images/home/six-packs-04.jpg
+    alt: Guinness 6 pack
+  - image: /assets/images/home/six-packs-05.jpg
+    alt: Heineken 6 pack
+  - image: /assets/images/home/six-packs-06.jpg
+    alt: Miller Lite 6 pack
+  - image: /assets/images/home/six-packs-07.jpg
+    alt: Michelob Ultra 6 pack
+twenty_four_packs:
+  - image: /assets/images/home/twenty-four-packs-01.jpg
+    alt: Budweiser 24 pack
+  - image: /assets/images/home/twenty-four-packs-02.jpg
+    alt: Bud Light 24 pack
+  - image: /assets/images/home/twenty-four-packs-03.jpg
+    alt: Corona Extra 24 pack
+  - image: /assets/images/home/twenty-four-packs-04.jpg
+    alt: Michelob Ultra 24 pack
+  - image: /assets/images/home/twenty-four-packs-05.jpg
+    alt: Modelo Especial 24 pack
+  - image: /assets/images/home/twenty-four-packs-06.jpg
+    alt: Miller Genuine Draft 24 pack
+  - image: /assets/images/home/twenty-four-packs-07.jpg
+    alt: Stella Artois 24 pack
+  - image: /assets/images/home/twenty-four-packs-08.jpg
+    alt: Yuengling Lager 24 pack
+store:
+  - image: /assets/images/store/store-01.jpg
+    alt: Coolers full of cold beer and drinks at Fine Beverage
+  - image: /assets/images/store/store-02.jpg
+    alt: The cooler aisle at Fine Beverage
+  - image: /assets/images/store/store-03.jpg
+    alt: Cases of beer stacked inside the store
+  - image: /assets/images/store/store-04.jpg
+    alt: 24-packs lined up along the wall
+  - image: /assets/images/store/store-05.jpg
+    alt: Stacks of beer cases by the door
+  - image: /assets/images/store/store-06.jpg
+    alt: Cases of Heineken next to the coolers
+  - image: /assets/images/store/store-07.jpg
+    alt: Cases of Bud Light and Budweiser inside the store
+  - image: /assets/images/store/store-08.jpg
+    alt: The ice freezer at Fine Beverage

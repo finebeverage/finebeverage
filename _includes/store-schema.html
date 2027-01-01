@@ -1,0 +1,4 @@
+{% assign s = site.data.store %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LiquorStore","name":{{ s.name | jsonify }},"url":{{ '/' | absolute_url | jsonify }},"image":{{ '/assets/images/store/store-01.jpg' | absolute_url | jsonify }},"telephone":{{ s.phone_link | jsonify }},"email":{{ s.email | jsonify }},"address":{"@type":"PostalAddress","streetAddress":{{ s.street | jsonify }},"addressLocality":{{ s.city | jsonify }},"addressRegion":{{ s.state | jsonify }},"postalCode":{{ s.zip | jsonify }},"addressCountry":"US"}}
+</script>

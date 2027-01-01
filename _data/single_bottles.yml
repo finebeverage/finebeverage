@@ -1,0 +1,76 @@
+- name: "Budweiser"
+  image: /assets/images/beers/single-bottles-budweiser.jpg
+  description: "Budweiser Single Bottle is available at Fine Beverage on Ogontz Ave. This classic American lager is known for its smooth, crisp, and refreshing taste with a clean finish."
+
+- name: "Bud Light"
+  image: /assets/images/beers/single-bottles-bud-light.jpg
+  description: "Bud Light Single Bottle is available at Fine Beverage on Ogontz Ave. This light American lager is known for its crisp, clean, and refreshing taste, making it a popular choice for game days, cookouts, parties, and casual everyday enjoyment."
+
+- name: "Coors Light"
+  image: /assets/images/beers/single-bottles-coors-light.jpg
+  description: "Coors Light Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its crisp, clean, and refreshing taste, Coors Light is a popular light beer choice for everyday enjoyment, game days, cookouts, and casual gatherings."
+
+- name: "Corona"
+  image: /assets/images/beers/single-bottles-corona.jpg
+  description: "Corona Single Bottle is available at Fine Beverage on Ogontz Ave. This popular Mexican lager is known for its crisp, smooth, and refreshing taste with a clean finish."
+
+- name: "Guinness"
+  image: /assets/images/beers/single-bottles-guinness.jpg
+  description: "Guinness Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its rich, smooth, and bold taste, Guinness is a classic stout with roasted malt flavor, creamy texture, and a distinctive dark finish."
+
+- name: "Heineken"
+  image: /assets/images/beers/single-bottles-heineken.jpg
+  description: "Heineken Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its smooth, crisp, and refreshing taste, Heineken is a popular premium lager with a balanced flavor and clean finish."
+
+- name: "Hurricane"
+  image: /assets/images/beers/single-bottles-hurricane.jpg
+  description: "Hurricane Beer Single Can is available at Fine Beverage on Ogontz Ave. Known for its bold, smooth, and full-flavored malt liquor taste, Hurricane is a popular choice for customers looking for a stronger, classic beer option."
+
+- name: "Landshark"
+  image: /assets/images/beers/single-bottles-landshark.jpg
+  description: "Landshark Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its smooth, refreshing, island-style lager taste, Landshark is a great choice for casual gatherings, cookouts, game days, and everyday enjoyment."
+
+- name: "Medalla"
+  image: /assets/images/beers/single-bottles-medalla.jpg
+  description: "Medalla Single Bottle is available at Fine Beverage on Ogontz Ave. This Puerto Rican lager is known for its crisp, light, and refreshing taste, making it a popular choice for warm days, casual get-togethers, and easy everyday enjoyment."
+
+- name: "Michelob Ultra"
+  image: /assets/images/beers/single-bottles-michelob-ultra.jpg
+  description: "Michelob Ultra Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its light, crisp, and refreshing taste, Michelob Ultra is a popular choice for customers looking for a smooth, easy-drinking beer option."
+
+- name: "Miller High Life"
+  image: /assets/images/beers/single-bottles-miller-high-life.jpg
+  description: "Miller High Life Single Bottle is available at Fine Beverage on Ogontz Ave. Known as a classic American lager, Miller High Life offers a smooth, crisp, and refreshing taste with a clean finish."
+
+- name: "Miller Lite"
+  image: /assets/images/beers/single-bottles-miller-lite.jpg
+  description: "Miller Lite Single Bottle is available at Fine Beverage on Ogontz Ave. This classic light beer is known for its crisp, smooth, and refreshing taste, making it a popular choice for game days, cookouts, and casual occasions."
+
+- name: "Modelo"
+  image: /assets/images/beers/single-bottles-modelo.jpg
+  description: "Modelo Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its rich, smooth, and refreshing Mexican lager taste, Modelo is a popular choice for meals, gatherings, cookouts, and everyday enjoyment."
+
+- name: "Modelo Chelada"
+  image: /assets/images/beers/single-bottles-modelo-chelada.jpg
+  description: "Modelo Chelada Single Bottle is available at Fine Beverage on Ogontz Ave. Modelo Chelada offers a bold, refreshing blend of beer with savory, citrus-inspired flavor, making it a popular choice for customers who enjoy flavored beer options."
+
+- name: "Natural Ice"
+  image: /assets/images/beers/single-bottles-natural-ice.jpg
+  description: "Natural Ice Single Can is available at Fine Beverage on Ogontz Ave. Known for its bold, crisp, and refreshing taste, Natural Ice is a popular choice for customers looking for a classic, stronger beer option."
+
+- name: "Pacifico"
+  image: /assets/images/beers/single-bottles-pacifico.jpg
+  description: "Pacifico Single Bottle is available at Fine Beverage on Ogontz Ave. This Mexican lager is known for its smooth, crisp, and refreshing taste with a clean finish, making it a great choice for cookouts, gatherings, and casual occasions."
+
+- name: "Presidente"
+  image: /assets/images/beers/single-bottles-presidente.jpg
+  description: "Presidente Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its crisp, smooth, and refreshing Caribbean lager taste, Presidente is a popular choice for casual get-togethers, cookouts, and everyday enjoyment."
+
+- name: "Steel Reserve 211"
+  image: /assets/images/beers/single-bottles-steel-reserve-211.jpg
+  description: "Steel Reserve 211 Single Can is available at Fine Beverage on Ogontz Ave. Known for its bold, full-flavored malt liquor taste, Steel Reserve 211 is a popular choice for customers looking for a stronger beer option."
+
+- name: "Stella Artois"
+  image: /assets/images/beers/single-bottles-stella-artois.jpg
+  description: "Stella Artois Single Bottle is available at Fine Beverage on Ogontz Ave. Known for its smooth, crisp, and refreshing premium lager taste, Stella Artois offers a balanced flavor with a clean finish."
+
