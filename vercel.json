@@ -6,10 +6,10 @@
   "outputDirectory": "_site",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/blank", "destination": "/single-bottles/", "permanent": true },
-    { "source": "/blank-1", "destination": "/single-cans/", "permanent": true },
-    { "source": "/blank-1-1", "destination": "/single-cans-malts/", "permanent": true },
-    { "source": "/blank-1-1-1", "destination": "/single-cans-seltzers/", "permanent": true },
-    { "source": "/game-day", "destination": "/", "permanent": true }
+    { "source": "/blank{/}?", "destination": "/single-bottles/", "permanent": true },
+    { "source": "/blank-1{/}?", "destination": "/single-cans/", "permanent": true },
+    { "source": "/blank-1-1{/}?", "destination": "/single-cans-malts/", "permanent": true },
+    { "source": "/blank-1-1-1{/}?", "destination": "/single-cans-seltzers/", "permanent": true },
+    { "source": "/game-day{/}?", "destination": "/", "permanent": true }
   ]
 }
