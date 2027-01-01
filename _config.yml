@@ -13,4 +13,4 @@ defaults:
     values: { layout: post }
   - scope: { path: "" }
     values: { image: /assets/images/store/store-01.jpg }
-exclude: [README.md, Gemfile, Gemfile.lock]
+exclude: [README.md, Gemfile, Gemfile.lock, vercel.json, _config.vercel.yml, vendor]

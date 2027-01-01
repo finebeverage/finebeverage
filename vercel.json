@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "jekyll",
+  "installCommand": "bundle install",
+  "buildCommand": "bundle exec jekyll build --config _config.yml,_config.vercel.yml",
+  "outputDirectory": "_site",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/blank", "destination": "/single-bottles/", "permanent": true },
+    { "source": "/blank-1", "destination": "/single-cans/", "permanent": true },
+    { "source": "/blank-1-1", "destination": "/single-cans-malts/", "permanent": true },
+    { "source": "/blank-1-1-1", "destination": "/single-cans-seltzers/", "permanent": true },
+    { "source": "/game-day", "destination": "/", "permanent": true }
+  ]
+}

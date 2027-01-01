@@ -1,0 +1,3 @@
+# Added on top of _config.yml when Vercel builds the site.
+url: https://www.finebeveragephiladelphia.com
+baseurl: ""

@@ -1,6 +1,6 @@
 # Fine Beverage website
 
-The website for Fine Beverage, 7159 Ogontz Ave, Philadelphia. It is a static site: pages, pictures and links only, with no ordering or forms. GitHub Pages builds it: every change saved to the `main` branch is live a minute or two later.
+The website for Fine Beverage, 7159 Ogontz Ave, Philadelphia. It is a static site: pages, pictures and links only, with no ordering or forms. Vercel builds it: every change saved to the `main` branch goes live a minute or two later, and every pull request gets its own preview address.
 
 ## Change something
 
@@ -24,15 +24,8 @@ Open the file on GitHub, click the pencil, edit, then click **Commit changes**.
 
 With Ruby installed: `bundle install`, then `bundle exec jekyll serve`, and open http://localhost:4000.
 
-## Publish
+## Hosting
 
-1. In the repository, **Settings > Pages**: deploy from the `main` branch, `/ (root)` folder.
-2. Check the preview address that GitHub shows.
-3. In **Settings > Pages > Custom domain**, enter `www.finebeveragephiladelphia.com`.
-4. In Wix, **Domains > Manage DNS Records**, replace the old `A` and `www` `CNAME` records:
-   - `A` records, blank host: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME`, host `www`: `finebeverage.github.io`
-   - Leave any `MX` and `TXT` records as they are.
-5. Back in **Settings > Pages**, turn on **Enforce HTTPS** once GitHub allows it.
-
-Old Wix addresses such as `/blank` and `/game-day` forward to the new pages.
+- **Code:** this repository.
+- **Hosting:** Vercel, set up by `vercel.json`. It also forwards old Wix addresses such as `/blank` and `/game-day`.
+- **Domain:** www.finebeveragephiladelphia.com, with DNS at Cloudflare.
