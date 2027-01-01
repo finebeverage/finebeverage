@@ -1,6 +1,6 @@
 # Fine Beverage website
 
-The website for Fine Beverage, 7159 Ogontz Ave, Philadelphia. GitHub Pages builds it: every change saved to the `main` branch is live a minute or two later.
+The website for Fine Beverage, 7159 Ogontz Ave, Philadelphia. It is a static site: pages, pictures and links only, with no ordering or forms. GitHub Pages builds it: every change saved to the `main` branch is live a minute or two later.
 
 ## Change something
 
@@ -10,7 +10,6 @@ Open the file on GitHub, click the pencil, edit, then click **Commit changes**.
 | --- | --- |
 | Phone, email, address, hours, social links | `_data/store.yml` |
 | Drinks on the Beers pages | `_data/single_bottles.yml`, `_data/single_cans.yml`, `_data/single_cans_malts.yml`, `_data/single_cans_seltzers.yml` |
-| Drinks in the Game Day six-pack builder | `_data/six_pack.yml` |
 | Home page pictures | `_data/gallery.yml` |
 | Home page words | `index.html` |
 | Colors and layout | `assets/css/site.css` |
@@ -20,8 +19,6 @@ Open the file on GitHub, click the pencil, edit, then click **Commit changes**.
 **Add a blog post:** add a file in `_posts/` named like `2027-01-15-my-post.md` and copy the top part (between the `---` lines) from an existing post.
 
 **Undo a change:** open the file's **History** on GitHub to see every earlier version.
-
-Six-pack orders are emailed through the store's EmailJS account. The address they go to and the email's wording are set there, not here.
 
 ## Preview on your computer (optional)
 
@@ -38,4 +35,4 @@ With Ruby installed: `bundle install`, then `bundle exec jekyll serve`, and open
    - Leave any `MX` and `TXT` records as they are.
 5. Back in **Settings > Pages**, turn on **Enforce HTTPS** once GitHub allows it.
 
-Old Wix addresses such as `/blank` forward to the new pages.
+Old Wix addresses such as `/blank` and `/game-day` forward to the new pages.
